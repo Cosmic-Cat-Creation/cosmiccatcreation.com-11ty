@@ -1,0 +1,43 @@
+{% extends "./base.njk" %}
+
+{% block content %}
+
+<img src="{{ logo | url }}" alt="Cosmic Cat Creation Logo" />
+
+<div class="flex flex-wrap justify-center">
+    {%- for link in socialLinks -%}
+    <a href={{ link.url | url }} target="_blank" rel="noopener noreferrer">
+        <img class="h-24 w-24" src="{{ link.icon }}" alt="{{ link.name }}" />
+    </a>
+    {%- endfor -%}
+</div>
+
+<div>
+    <p class="text-center text-4xl font-bold">Upcoming Events</p>
+    <div
+        class="mx-auto grid max-w-4xl grid-cols-1 space-y-2 px-2 py-4 lg:space-y-0 lg:space-x-4 lg:px-8 lg:grid-cols-3 lg:max-w-7xl">
+        {%- for event in events -%}
+        <div class="shadow-smi rounded-2xl bg-dark-purple p-4">
+            <a href="{{ event.url | url }}"" target=" _blank" rel="noopener noreferrer">
+                <p class="text-center text-3xl font-medium text-light-purple">
+                    {{ event.name }}
+                </p>
+                <p class="mb-4 text-center text-xl text-light-purple">
+                    {{ event.location }}
+                </p>
+                {%- for date in event.dates -%}
+                <p class="text-center text-xl text-light-purple">
+                    {{ date.date | eventDate }}&nbsp;{{ date.startTime }}–{{ date.endTime }}
+                </p>
+                {%- endfor -%}
+            </a>
+        </div>
+        {%- endfor -%}
+    </div>
+</div>
+
+
+<div class="markdown text-center text-4xl font-bold">
+    {{ content | safe }}
+</div>
+{% endblock %}

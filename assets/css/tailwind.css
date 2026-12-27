@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-purple: #c092d2;
+  --color-dark-purple: #710a73;
+}

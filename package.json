@@ -1,0 +1,35 @@
+{
+  "name": "cosmiccatcreation.com-11ty",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm-run-all -p dev:*",
+    "build": "run-s build:*",
+    "dev:11ty": "eleventy --serve",
+    "dev:tailwind": "tailwindcss -i assets/css/tailwind.css -o _site/assets/css/tailwind.css --watch --postcss",
+    "build:11ty": "eleventy",
+    "build:tailwind": "tailwindcss -i assets/css/tailwind.css -o _site/assets/css/tailwind.css --postcss"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.31.0",
+  "type": "module",
+  "dependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "dotenv": "^18.0.10",
+    "eleventy-plugin-tailwindcss-4": "^3.0.0",
+    "luxon": "^3.7.2",
+    "markdown-it": "^15.2.1",
+    "markdown-it-class": "^1.0.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

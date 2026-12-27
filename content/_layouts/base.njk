@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="{{ '/favicon.ico' | url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/styles.css' | url }}">
+  <title>{{ title }}</title>
+  <meta name="og:title" content="{{ title }}" />
+  <meta name="og:locale" content="en_US" />
+  <meta name="og:image" content="{{ ogImage | url }}" />
+
+  {%- if goatCounter.websiteUrl and goatCounter.scriptUrl -%}
+  <script data-goatcounter="{{ goatCounter.websiteUrl | url }}" async
+    src="{{ goatCounter.scriptUrl | url }}"> </script>
+  {%- endif -%}
+</head>
+
+<body class="bg-light-purple">
+  <main
+    class="flex min-h-screen flex-col items-center justify-between gap-y-8 px-4 py-8 lg:px-8 lg:py-16">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+
+</html>

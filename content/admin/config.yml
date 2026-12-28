@@ -1,0 +1,66 @@
+local_backend: true
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "images"
+collections:
+  - label: "Pages"
+    name: "pages"
+    files:
+      - label: "Home Page"
+        name: "home"
+        file: "content/index.md"
+        fields:
+          - { label: Title, name: title, widget: string }
+          - label: "Social links"
+            name: "socialLinks"
+            widget: "list"
+            summary: "{{fields.platform}}"
+            fields:
+              - label: "Platform"
+                name: "platform"
+                widget: "select"
+                options:
+                  - { label: "Instagram", value: "instagram" }
+                  - { label: "Bluesky", value: "bluesky" }
+                  - { label: "Cara", value: "cara" }
+                  - { label: "Discord", value: "discord" }
+                  - { label: "Email", value: "email" }
+                  - { label: "Facebook", value: "facebook" }
+                  - { label: "Ko-fi", value: "ko-fi" }
+                  - { label: "Mastodon", value: "mastodon" }
+                  - { label: "Tiktok", value: "tiktok" }
+                  - { label: "Twitch", value: "twitch" }
+                  - { label: "Youtube", value: "youtube" }
+              - { label: Link, name: url, widget: string }
+          - label: "Events"
+            name: "events"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Location, name: location, widget: string }
+              - { label: Link, name: url, widget: string }
+              - label: Dates
+                name: dates
+                widget: list
+                fields:
+                  - label: Date
+                    name: date
+                    widget: "datetime"
+                    default: "{{now}}"
+                    date_format: "YYYY-MM-DD"
+                    time_format: false
+                  - label: Start time
+                    name: startTime
+                    widget: "datetime"
+                    # default: "{{now}}"
+                    date_format: false
+                    time_format: "HH:mm"
+                  - label: End time
+                    name: endTime
+                    widget: "datetime"
+                    # default: "{{now}}"
+                    date_format: false
+                    time_format: "HH:mm"
+          - { label: Body, name: body, widget: markdown }

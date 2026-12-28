@@ -17,7 +17,8 @@
 <div class="flex flex-wrap justify-center">
     {%- for link in socialLinks -%}
     <a href={{ link.url | url }} target="_blank" rel="noopener noreferrer">
-        <img class="h-24 w-24" src="{{ link.icon }}" alt="{{ link.name }}" />
+        <img class="h-24 w-24" src="/icons/{{ link.platform }}.svg"
+            alt="{{ link.platform }}" />
     </a>
     {%- endfor -%}
 </div>

@@ -35,6 +35,6 @@ export default function (eleventyConfig) {
   eleventyConfig.setLayoutsDirectory("_layouts");
 
   eleventyConfig.addPassthroughCopy({ "assets/favicon.ico": "/" });
-  eleventyConfig.addPassthroughCopy({ "assets/icons": "icons" });
-  eleventyConfig.addPassthroughCopy({ "assets/images": "images" });
+  eleventyConfig.addPassthroughCopy({ "assets/scripts": "scripts" });
+  eleventyConfig.addPassthroughCopy("**/config.yml");
 }

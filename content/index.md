@@ -4,17 +4,13 @@ title: Cosmic Cat Creation
 logo: /images/logo.png
 ogImage: /images/logo.png
 socialLinks:
-  - name: Instagram
-    icon: /icons/instagram.svg
-    url: https://www.instagram.com/cosmiccatcreation/ 
-  - name: Twitch
-    icon: /icons/twitch.svg
+  - platform: instagram
+    url: https://www.instagram.com/cosmiccatcreation/
+  - platform: twitch
     url: https://www.twitch.tv/cosmiccatcreation
-  - name: Bluesky
-    icon: /icons/bluesky.svg
+  - platform: bluesky
     url: https://bsky.app/profile/cosmiccatcreation.bsky.social
-  - name: Discord
-    icon: /icons/discord.svg
+  - platform: discord
     url: https://discord.gg/XeeM2uBWd5
 events:
   - name: PonyFest

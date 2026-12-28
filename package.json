@@ -25,6 +25,7 @@
   "type": "module",
   "dependencies": {
     "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-img": "^7.1.1",
     "dotenv": "^18.0.10",
     "eleventy-plugin-tailwindcss-4": "^3.0.0",
     "luxon": "^3.7.2",

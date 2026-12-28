@@ -2,6 +2,16 @@
 
 {% block content %}
 
+{%- set eventBaseClass = "mx-auto grid max-w-4xl grid-cols-1 space-y-2 px-2 py-4 lg:space-y-0 lg:space-x-4 lg:px-8" -%}
+
+{%- if events.length == 1 -%}
+{%- set eventNumClass = "lg:max-w-sm" -%}
+{%- elif events.length == 2 -%}
+{%- set eventNumClass = "lg:grid-cols-2" -%}
+{%- else -%}
+{%- set eventNumClass = "lg:max-w-7xl lg:grid-cols-3" -%}
+{%- endif -%}
+
 <img src="{{ logo | url }}" alt="Cosmic Cat Creation Logo" />
 
 <div class="flex flex-wrap justify-center">
@@ -14,9 +24,8 @@
 
 <div>
     <p class="text-center text-4xl font-bold">Upcoming Events</p>
-    <div
-        class="mx-auto grid max-w-4xl grid-cols-1 space-y-2 px-2 py-4 lg:space-y-0 lg:space-x-4 lg:px-8 lg:grid-cols-3 lg:max-w-7xl">
-        {%- for event in events -%}
+    <div class="{{ eventBaseClass }} {{ eventNumClass }}">
+        {%- for event in events.slice(0,3) -%}
         <div class="shadow-smi rounded-2xl bg-dark-purple p-4">
             <a href="{{ event.url | url }}"" target=" _blank" rel="noopener noreferrer">
                 <p class="text-center text-3xl font-medium text-light-purple">

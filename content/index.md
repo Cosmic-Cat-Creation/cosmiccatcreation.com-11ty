@@ -13,16 +13,6 @@ socialLinks:
   - platform: discord
     url: https://discord.gg/XeeM2uBWd5
 events:
-  - name: PonyFest
-    location: Hägerstensåsens medborgarhus, Stockholm
-    url: https://www.ponyfest.se/
-    dates:
-      - date: 2026-08-15
-        startTime: 12:30
-        endTime: 17:00
-      - date: 2026-08-16
-        startTime: 10:00
-        endTime: 15:00
   - name: StarMarket
     location: Folkes, Sjödalstorget 1, Huddinge
     url: https://www.instagram.com/starmarketswe

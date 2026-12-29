@@ -13,13 +13,6 @@ socialLinks:
   - platform: discord
     url: https://discord.gg/XeeM2uBWd5
 events:
-  - name: StarMarket
-    location: Folkes, Sjödalstorget 1, Huddinge
-    url: https://www.instagram.com/starmarketswe
-    dates:
-      - date: 2026-09-19
-        startTime: 11:00
-        endTime: 16:00
   - name: DreamHack 2026
     location: Stockholmsmässan
     url: https://dreamhack.com/stockholm

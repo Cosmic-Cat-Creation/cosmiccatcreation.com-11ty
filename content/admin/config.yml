@@ -1,7 +1,16 @@
-local_backend: true
 backend:
-  name: git-gateway
+  name: github
+  repo: Cosmic-Cat-Creation/cosmiccatcreation.com-11ty
   branch: main
+  site_domain: https://cosmiccatcreation.com
+  base_url: https://cosmiccatcreation.com
+  auth_endpoint: /api/auth
+  commit_messages:
+    create: Create  ""
+    update: Update  ""
+    delete: Delete  ""
+    uploadMedia: Upload ""
+    deleteMedia: Delete ""
 media_folder: "images"
 collections:
   - label: "Pages"

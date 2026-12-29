@@ -13,19 +13,13 @@ socialLinks:
   - platform: discord
     url: https://discord.gg/XeeM2uBWd5
 events:
-  - name: DreamHack 2026
-    location: Stockholmsmässan
-    url: https://dreamhack.com/stockholm
+  - name: Uppsala Retromarket
+    location: Grand, Uppsala
+    url: https://www.instagram.com/uppsalaretromarket
     dates:
-      - date: 2026-11-27
-        startTime: 12:00
-        endTime: 21:00
-      - date: 2026-11-28
-        startTime: 10:00
-        endTime: 21:00
-      - date: 2026-11-29
-        startTime: 10:00
-        endTime: 20:00
+      - date: 2027-01-31
+        startTime: 11:00
+        endTime: 15:00
 ---
 
 Can't wait? Check out my [webshop](https://cosmiccatcreation.sumupstore.com/)!
